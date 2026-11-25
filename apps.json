@@ -156,17 +156,17 @@
       "bundleIdentifier": "com.stremio.pal",
       "developerName": "SimoGHcoder",
       "subtitle": "Media Player",
-      "localizedDescription": "Download automatico dell'IPA ufficiale di Stremio estratto dalla CDN diretta.\n\n- **Ultima Versione Sincronizzata:** 2.1.2 (2.1.2b27)\n- **Sorgente:** [Stremio CDN Direct](https://dl.strem.io/apple/2.1.2b27/ios/stremio_iOS.ipa)\n",
+      "localizedDescription": "Download automatico dell'IPA ufficiale di Stremio estratto dalla CDN diretta.\n\n- **Ultima Versione Sincronizzata:** 2.1.3 (2.1.3b28)\n- **Sorgente:** [Stremio CDN Direct](https://dl.strem.io/apple/2.1.3b28/ios/stremio_iOS.ipa)\n",
       "iconURL": "https://raw.githubusercontent.com/SimoGHcoder/iosrepo/main/icons/com.stremio.pal.png",
       "tintColor": "#8A52F5",
       "overwriteExisting": true,
       "versions": [
         {
-          "version": "2.1.2",
+          "version": "2.1.3",
           "date": "2026-09-17T13:34:59Z",
           "downloadURL": "https://github.com/SimoGHcoder/iosrepo/releases/download/Stremio/Stremio.ipa",
-          "localizedDescription": "Download automatico dell'IPA ufficiale di Stremio estratto dalla CDN diretta.\n\n- **Ultima Versione Sincronizzata:** 2.1.2 (2.1.2b27)\n- **Sorgente:** [Stremio CDN Direct](https://dl.strem.io/apple/2.1.2b27/ios/stremio_iOS.ipa)\n",
-          "size": 88256855,
+          "localizedDescription": "Download automatico dell'IPA ufficiale di Stremio estratto dalla CDN diretta.\n\n- **Ultima Versione Sincronizzata:** 2.1.3 (2.1.3b28)\n- **Sorgente:** [Stremio CDN Direct](https://dl.strem.io/apple/2.1.3b28/ios/stremio_iOS.ipa)\n",
+          "size": 88297123,
           "bundleIdentifier": "com.stremio.pal",
           "appID": "com.stremio.pal"
         }
