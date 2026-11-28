@@ -5,6 +5,27 @@
   "iconURL": "https://raw.githubusercontent.com/SimoGHcoder/iosrepo/main/repoicon.png",
   "apps": [
     {
+      "name": "Termius",
+      "bundleIdentifier": "com.crystalnix.ServerAuditor",
+      "developerName": "SimoGHcoder",
+      "subtitle": "Utilità / Mod",
+      "localizedDescription": "Applicazione Termius.",
+      "iconURL": "https://raw.githubusercontent.com/SimoGHcoder/iosrepo/main/icons/com.crystalnix.ServerAuditor.png",
+      "tintColor": "#007AFF",
+      "overwriteExisting": true,
+      "versions": [
+        {
+          "version": "5.9.5",
+          "date": "2026-11-28T10:35:34Z",
+          "downloadURL": "https://github.com/SimoGHcoder/iosrepo/releases/download/Termius/Termius_Terminal_SSH_client-v5.9.5-ipaomtk.com.ipa",
+          "localizedDescription": "Versione 5.9.5",
+          "size": 108111971,
+          "bundleIdentifier": "com.crystalnix.ServerAuditor",
+          "appID": "com.crystalnix.ServerAuditor"
+        }
+      ]
+    },
+    {
       "name": "Nuvio",
       "bundleIdentifier": "com.nuvio.media",
       "developerName": "SimoGHcoder",
