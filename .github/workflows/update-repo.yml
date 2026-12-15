@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: auto-extract-${{ github.ref }}
+  group: iosrepo-build-${{ github.repository }}
   cancel-in-progress: true
 
 permissions:
@@ -355,8 +355,20 @@ jobs:
           git add apps.json icons/ README.md
           if ! git diff --staged --quiet; then
             git commit -m "auto: correzione lettura versione esatta da IPA plist"
-            git pull --rebase origin main
-            git push origin main
+            # Sincronizza con main dopo il commit: un altro workflow può aver pubblicato
+            # nuovi cambiamenti tra checkout e push. In caso di conflitto, riprova una volta
+            # partendo dallo stato remoto più recente.
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then
+                echo "Push completato al tentativo $attempt."
+                exit 0
+              fi
+              echo "Push rifiutato al tentativo $attempt; riprovo dopo il refresh di origin/main."
+            done
+            echo "Impossibile pubblicare su main dopo 3 tentativi."
+            exit 1
           else
             echo "Nessun cambiamento rilevato."
           fi
